@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>正在进入新博直播...</title>
+    <style>
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; background-color: #1a1a1a; overflow: hidden; }
+        #weixin-mask { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 9999; }
+        #weixin-mask img { width: 100%; height: 100%; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <div id="weixin-mask"><img src="guide.png"></div>
+    <script type="text/javascript">
+        function isWeixin() { return /MicroMessenger/i.test(navigator.userAgent.toLowerCase()); }
+        if (isWeixin()) {
+            document.getElementById('weixin-mask').style.display = 'block';
+        } else {
+            window.location.href = "https://xb6.me/";
+        }
+    </script>
+</body>
+</html>
